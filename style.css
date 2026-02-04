@@ -1,0 +1,170 @@
+/* Сброс стилей */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.container {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #00ff00;
+  text-shadow: 0 0 10px #00ff00;
+}
+
+input, button {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+input:focus, button:focus {
+  border-color: #4caf50;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.language-switch button {
+  width: 48%;
+  margin: 10px 1%;
+}
+
+button.button-animate {
+  background-color: #4caf50;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+button.button-animate:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.background-select button {
+  margin: 5px;
+  background-color: #222;
+  color: #00ff00;
+}
+
+.background-select button:hover {
+  background-color: #00ff00;
+  color: black;
+}
+
+/* Стили для формы регистрации */
+.register-form input {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.captcha {
+  color: #fff;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Стили для секции с фото */
+.login-photo img {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Основной банкинг и карта */
+.card-section {
+  background-color: #ffcc00;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.card {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* История транзакций */
+.transaction-section {
+  margin-top: 30px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.8);
+}
+
+.transaction-section h3 {
+  color: #00ff00;
+  margin-bottom: 10px;
+}
+
+.transaction-section li {
+  background-color: #222;
+  color: #fff;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 4px;
+  border: 1px solid #00ff00;
+}
+
+/* Стили для перевода и настроек */
+.settings-section, .transfer-section {
+  margin-top: 20px;
+  background-color: #ffcc00;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.settings-section h3, .transfer-section h3 {
+  color: #00ff00;
+}
+
+/* Стили для выбора фона */
+.background-select {
+  margin-top: 20px;
+}
+
+.user-info {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #00ff00;
+  font-size: 1.1em;
+}

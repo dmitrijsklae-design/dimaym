@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Bank</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Логотип и заголовок -->
+    <div class="logo">
+      <img src="images/tinkoff-logo.png" alt="Business Bank Logo" width="100">
+    </div>
+
+    <h1 id="page-title">Business Bank</h1>
+
+    <!-- Переключение языков -->
+    <div class="language-switch">
+      <button onclick="changeLanguage('ru')">RU</button>
+      <button onclick="changeLanguage('en')">EN</button>
+    </div>
+
+    <!-- Фон -->
+    <div class="background-select">
+      <button onclick="setBackground(1)">Фон 1</button>
+      <button onclick="setBackground(2)">Фон 2</button>
+      <button onclick="setBackground(3)">Фон 3</button>
+      <button onclick="setBackground(4)">Фон 4</button>
+      <button onclick="setBackground(5)">Фон 5</button>
+    </div>
+
+    <!-- Ник и баланс в правом верхнем углу -->
+    <div class="user-info" style="display: none;">
+      <span id="username-display"></span> | Баланс: <span id="balance-display"></span> руб.
+    </div>
+
+    <!-- ФОТО при входе/регистрации -->
+    <div class="login-photo">
+      <img src="images/login-photo.png" alt="Photo" width="250">
+    </div>
+
+    <!-- Регистрация -->
+    <div class="register-form" id="register-form">
+      <h2 id="register-heading">Регистрация</h2>
+      <input type="text" id="username" placeholder="Введите логин" />
+      <input type="password" id="password" placeholder="Введите пароль" />
+      <div class="captcha">
+        <span id="captcha-question"></span>
+        <input type="number" id="captcha-answer" placeholder="Ответ" />
+      </div>
+      <button id="register-btn" class="button-animate">Зарегистрироваться</button>
+    </div>
+
+    <!-- Вход -->
+    <div class="login-form" id="login-form" style="display: none;">
+      <input type="text" id="login-username" placeholder="Введите логин" />
+      <input type="password" id="login-password" placeholder="Введите пароль" />
+      <button id="login-btn" class="button-animate">Войти</button>
+    </div>
+
+    <!-- Основной банковский интерфейс -->
+    <div class="bank-section" style="display: none;">
+      <h2 id="balance-heading">Ваш баланс: <span id="balance">0</span> руб.</h2>
+      <button id="clicker-btn" class="button-animate">+1 руб.</button>
+      <button id="logout-btn" class="button-animate">Выйти</button>
+
+      <div id="card-section" class="card-section" style="display: none;">
+        <h3>Ваша карта:</h3>
+        <div id="card" class="card">
+          <span>Номер карты: <span id="card-number">**** **** **** ****</span></span><br>
+          <span>Код: <span id="card-code">XXXXXX</span></span>
+        </div>
+      </div>
+
+      <!-- История транзакций в отдельном разделе -->
+      <div id="transaction-section" class="transaction-section">
+        <h3>История транзакций:</h3>
+        <ul id="history-list"></ul>
+      </div>
+
+      <!-- Переводы и настройки -->
+      <div id="settings-section" class="settings-section" style="display: none;">
+        <h3>Настройки</h3>
+        <button id="settings-btn">Изменить настройки</button>
+      </div>
+      <div id="transfer-section" class="transfer-section" style="display: none;">
+        <h3>Перевод средств</h3>
+        <input type="number" id="transfer-amount" placeholder="Сумма для перевода" />
+        <button id="transfer-btn">Перевести</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
